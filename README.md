@@ -17,7 +17,7 @@ A workflow management system for tracking AutoCAD design jobs at Lindsay Precast
    MONGODB_URI="your_mongodb_connection_string"
    ```
 
-2. Open `workflow-manager.html` in a web browser
+2. Open `index.html` in a web browser or deploy to Vercel/Netlify
 
 ## Workflow Stages
 
